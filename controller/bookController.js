@@ -1,6 +1,6 @@
 
 const books = require("../models/bookModel");
-const stripe = require('stripe')('sk_test_51SLjEk38kmP7Clp83mdkOtJ964CxalolwQFt90m9f4vttCNgTCo7daAmRbdxjdWvjlMsgOo3PhPdtD0IDvVIiZge00pjotcPqh');
+const stripe = require('stripe')(process.env.stripeSK)
 
 // add book
 exports.addBookController = async (req, res) => {
